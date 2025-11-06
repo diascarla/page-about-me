@@ -1,0 +1,17 @@
+body{
+    background-color: black;
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    text-align: center;
+    margin-top: 50px;
+}
+
+img{
+    width: 30%;
+    border-radius: 10rem;
+}
+
+a{
+    text-decoration: none;
+    color: purple;
+}
